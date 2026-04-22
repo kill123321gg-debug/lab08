@@ -1,0 +1,18 @@
+# 步骤3: 添加工具（Tools）
+
+# 3.1 搜索工具（DuckDuckGoSearchRun）
+# 搜索工具：用于回答事实性问题（时间、地点等）
+search_tool = DuckDuckGoSearchRun()
+
+# 3.2 计算器工具（calculator）
+# 计算器工具：支持简单数学表达式
+@tool
+def calculator(expression: str) -> str:
+    """用于数学计算，例如 2+2, 10*5, 3**2"""
+    try:
+        return str(eval(expression))
+    except Exception:
+        return "计算错误"
+
+# 添加工具列表
+tools = [search_tool, calculator]

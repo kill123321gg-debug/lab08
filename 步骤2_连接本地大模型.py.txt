@@ -1,0 +1,10 @@
+# 步骤2: 连接本地大模型
+
+# 设置Ollama地址
+os.environ["OLLAMA_HOST"] = "127.0.0.1:11434"
+
+# 连接本地Ollama大模型
+llm = ChatOllama(
+    model="qwen3:0.6b",
+    temperature=0.2
+)

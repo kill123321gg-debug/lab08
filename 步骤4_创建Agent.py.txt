@@ -1,0 +1,7 @@
+# 步骤4: 创建Agent
+
+# 创建Agent
+agent = create_agent(
+    model=llm,
+    tools=tools
+)

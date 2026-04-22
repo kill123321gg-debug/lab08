@@ -1,0 +1,10 @@
+# 步骤6: 定义强制搜索机制函数 need_search
+
+# 判断是否需要强制搜索
+def need_search(query: str) -> bool:
+    """
+    当用户问题包含以下关键词时返回True：
+    什么时候、哪里、谁、时间、地点、发布
+    """
+    keywords = ["什么时候", "哪里", "谁", "时间", "地点", "发布", "哪年", "哪天"]
+    return any(k in query for k in keywords)

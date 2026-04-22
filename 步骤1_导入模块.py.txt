@@ -1,0 +1,7 @@
+# 步骤1: 导入模块
+
+import os
+from langchain_ollama import ChatOllama
+from langchain_community.tools import DuckDuckGoSearchRun
+from langchain.tools import tool
+from langchain.agents import create_agent

@@ -33,6 +33,8 @@ from langchain_core.output_parsers import JsonOutputParser
 # ============================================================
 # 配置
 # ============================================================
+print("正在启动 LangChain Agent...")
+
 app = Flask(__name__, static_folder="public")
 
 HOST = os.environ.get("HOST", "0.0.0.0")
